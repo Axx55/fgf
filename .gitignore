@@ -1,0 +1,36 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.buildlog/
+.history
+.svn/
+.metadata/
+*.iml
+*.lock
+
+# IntelliJ
+*.iml
+.idea/
+
+# Visual Studio Code
+.vscode/
+
+# Flutter/Dart/Pub
+build/
+.dart_tool/
+.packages
+.pub/
+packages/
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# Node
+node_modules/
+npm-debug.log*
+
+# Windows
+nul
